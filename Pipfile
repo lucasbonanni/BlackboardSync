@@ -5,7 +5,7 @@ name = "pypi"
 
 [packages]
 requests = "==2.34.2"
-lxml = "==5.4.0"
+lxml = "==6.1.0"
 appdirs = "==1.4.4"
 python-dateutil = "==2.9.0.post0"
 pyqt6 = "==6.11.0"
